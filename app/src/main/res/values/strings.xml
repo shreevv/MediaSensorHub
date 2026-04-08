@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">MediaSensorHub</string>
+
+    <string name="dash_title">MediaSensorHub</string>
+    <string name="dash_subtitle">Select a module to continue</string>
+    <string name="dash_media_label">Media Player</string>
+    <string name="dash_sensor_label">Sensor Monitor</string>
+    <string name="dash_footer">System Architecture Application</string>
+    
+    <string name="toast_opening_media">Opening Media Player</string>
+    <string name="toast_opening_sensor">Opening Sensor Monitor</string>
+
+    <string name="media_page_title">Media Player Controls</string>
+    <string name="media_url_hint">Enter Video URL here...</string>
+    <string name="media_btn_open_file">Open Audio File</string>
+    <string name="media_btn_open_url">Stream Video URL</string>
+    
+    <string name="desc_play">Play Button</string>
+    <string name="desc_pause">Pause Button</string>
+    <string name="desc_stop">Stop Button</string>
+    <string name="desc_restart">Restart Button</string>
+
+    <string name="toast_enter_url">Enter a URL first</string>
+    <string name="toast_playing">Playing</string>
+    <string name="toast_paused">Paused</string>
+    <string name="toast_stopped">Stopped</string>
+    <string name="toast_restarted">Restarted</string>
+    <string name="toast_ready">Ready to Play</string>
+    <string name="toast_error">Error loading media</string>
+
+    <string name="sensor_page_title">Real-Time Sensors</string>
+    
+    <string name="sensor_accel_title">Accelerometer (m/s²)</string>
+    <string name="sensor_light_title">Light Sensor (Lux)</string>
+    <string name="sensor_prox_title">Proximity Sensor (cm)</string>
+    
+    <string name="sensor_waiting_x">X: Waiting for data...</string>
+    <string name="sensor_waiting_y">Y: Waiting for data...</string>
+    <string name="sensor_waiting_z">Z: Waiting for data...</string>
+    <string name="sensor_waiting_level">Level: Waiting for data...</string>
+    <string name="sensor_waiting_distance">Distance: Waiting for data...</string>
+
+</resources>
